@@ -1123,10 +1123,39 @@
 
         <!-- ======= Year in Review ======= -->
         <div class="year-in-review">
-          <div class="section-title">
-            <h1>Year 2025 in Review</h1>
+          <div class="section-title year-review-header">
+            <h1>Year in Review</h1>
             <p class="review-intro">A compact snapshot of the music, artists, and listening habits that shaped my year.</p>
+            <!-- Year Selector Dropdown -->
+            <div class="year-selector-wrap">
+              <label for="year-select" class="year-selector-label"><i class="fas fa-calendar-alt"></i> Select Year</label>
+              <select id="year-select" class="year-selector" aria-label="Select year">
+                <option value="2026" selected>2026</option>
+                <option value="2025">2025</option>
+              </select>
+            </div>
           </div>
+
+          <!-- ===== 2026 Content (Coming Soon) ===== -->
+          <div class="year-data" data-year="2026">
+            <div class="coming-soon-block" aria-label="2026 Wrapped coming soon">
+              <div class="cs-icon-row">
+                <span class="cs-icon spotify-cs"><i class="fab fa-spotify"></i></span>
+                <span class="cs-plus">+</span>
+                <span class="cs-icon youtube-cs"><i class="fab fa-youtube"></i></span>
+              </div>
+              <h2 class="cs-title">2026 Wrapped &amp; Recap</h2>
+              <p class="cs-subtitle">Spotify Wrapped and YouTube Recap 2026 haven't dropped yet — check back in December!</p>
+              <div class="cs-badges">
+                <span class="cs-badge spotify-badge"><i class="fab fa-spotify"></i> Spotify Wrapped 2026</span>
+                <span class="cs-badge youtube-badge"><i class="fab fa-youtube"></i> YouTube Recap 2026</span>
+              </div>
+              <div class="cs-countdown-label">Coming Soon &middot; December 2026</div>
+            </div>
+          </div>
+
+          <!-- ===== 2025 Content ===== -->
+          <div class="year-data" data-year="2025" style="display:none;">
           <div class="review-highlights" aria-label="2025 review highlights">
             <div>
               <span>Spotify Genres</span>
@@ -1384,6 +1413,7 @@
               </div>
             </div>
           </div>
+          </div><!-- end year-data 2025 -->
         </div>
         <!-- ======= Spotify Playlist ======= -->
         <div class="spotify-playlist mb-5">

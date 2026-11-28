@@ -782,3 +782,34 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 */
+
+// ---- MyOrbit Year Selector ----
+(function () {
+  'use strict';
+
+  function initYearSelector() {
+    var selector = document.getElementById('year-select');
+    if (!selector) return;
+
+    function switchYear(year) {
+      document.querySelectorAll('.year-data').forEach(function (el) {
+        var isActive = el.dataset.year === year;
+        el.style.display = isActive ? '' : 'none';
+        el.setAttribute('aria-hidden', isActive ? 'false' : 'true');
+      });
+    }
+
+    // Show 2026 by default on load
+    switchYear(selector.value);
+
+    selector.addEventListener('change', function () {
+      switchYear(this.value);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initYearSelector);
+  } else {
+    initYearSelector();
+  }
+})();
