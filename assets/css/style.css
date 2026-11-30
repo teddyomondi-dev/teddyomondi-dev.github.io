@@ -5618,3 +5618,94 @@ body:has(#header.header-tops:not(.header-top)) .mobile-nav .active > a {
   background: transparent;
   text-shadow: 0 0 8px #00f, 0 0 18px rgba(111, 163, 255, 0.9);
 }
+
+/* Seasonal theme switch */
+.christmas-toggle {
+  position: fixed;
+  top: 22px;
+  right: clamp(18px, 3vw, 42px);
+  z-index: 10010;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 38px;
+  padding: 7px 0 7px 12px;
+  border: 0;
+  border-left: 1px solid rgba(255, 242, 168, 0.42);
+  color: rgba(235, 241, 255, 0.88);
+  background: transparent;
+  font: 600 0.66rem/1 "Montserrat", "Segoe UI", sans-serif;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.25s ease, border-color 0.25s ease, text-shadow 0.25s ease;
+}
+
+.christmas-toggle:hover,
+.christmas-toggle:focus-visible {
+  color: #fff2a8;
+  border-left-color: #fff2a8;
+  outline: none;
+  text-shadow: 0 0 12px rgba(255, 242, 168, 0.64);
+}
+
+.christmas-toggle-icon {
+  color: #8bd3ff;
+  font-size: 1.1rem;
+  line-height: 1;
+  transition: color 0.25s ease, transform 0.35s ease;
+}
+
+.christmas-toggle:hover .christmas-toggle-icon,
+.christmas-toggle:focus-visible .christmas-toggle-icon {
+  color: #fff2a8;
+  transform: rotate(45deg);
+}
+
+body.festive-theme .christmas-toggle {
+  color: #fff2a8;
+  border-left-color: rgba(255, 242, 168, 0.68);
+  text-shadow: 0 0 12px rgba(255, 242, 168, 0.4);
+}
+
+body.festive-theme .christmas-toggle-icon {
+  color: #ff777d;
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .letter {
+  -webkit-text-stroke-color: #b9dcff;
+  text-shadow: 0 0 8px rgba(139, 211, 255, 0.92), 0 0 24px rgba(255, 242, 168, 0.38);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .letter::before {
+  -webkit-text-stroke-color: rgba(255, 242, 168, 0.7);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .neon-line-inner {
+  border-color: #fff2a8;
+  box-shadow: 0 0 6px #fff2a8, 0 0 16px rgba(255, 91, 91, 0.7);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .caption {
+  color: #fff2a8;
+  text-shadow: 0 0 10px rgba(255, 242, 168, 0.84), 0 0 22px rgba(255, 91, 91, 0.46);
+}
+
+@media (max-width: 991px) {
+  .christmas-toggle {
+    top: 18px;
+    right: 62px;
+  }
+}
+
+@media (max-width: 575px) {
+  .christmas-toggle {
+    top: 16px;
+    right: 54px;
+    min-height: 34px;
+    gap: 6px;
+    padding-left: 9px;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+  }
+}

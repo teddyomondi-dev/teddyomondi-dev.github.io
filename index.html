@@ -28,21 +28,22 @@
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
-  <!-- Christmas Elements -->
-  <!-- <div class="christmas-lights-container"></div> --> <!-- Removed in favor of section title lights -->
+  <!-- Seasonal theme control -->
+  <!-- <div class="christmas-lights-container"></div> -->
   <!-- <div class="christmas-badge">🎄 2025 Edition</div>
   <div class="holiday-greeting" id="holiday-greeting">✨ Happy Holidays from This guy ✨<br>Wishing you a joyful festive
     season.</div>
-
-  <button id="christmas-toggle" class="christmas-toggle">
-    🎄 Christmas Mode
-  </button>
 
   <button id="fullscreen-toggle" class="fullscreen-toggle" title="Toggle Full Screen">
     ⛶ Full Screen
   </button>
 
   <canvas id="snow-canvas"></canvas> -->
+
+  <button id="christmas-toggle" class="christmas-toggle" type="button" aria-pressed="false">
+    <span class="christmas-toggle-icon" aria-hidden="true">✦</span>
+    <span class="christmas-toggle-label">Christmas: Off</span>
+  </button>
 
   <!-- ======= Header ======= -->
   <header id="header" class="header-tops">
@@ -132,7 +133,7 @@
         </div>
 
         <div class="home-actions">
-          <a href="#projects" class="home-btn home-btn-primary">View Projects</a>
+          <a href="#projects" class="home-btn home-btn-primary">View Proects</a>
           <a href="#contact" class="home-btn home-btn-secondary">Let's Talk</a>
         </div>
 
@@ -1705,6 +1706,7 @@
   <script src="assets/vendor/venobox/venobox.min.js"></script>
   <!-- Template Main JS File -->
   <script src="assets/js/main.js?v=blog-read-more-20260501"></script>
+  <script src="assets/js/christmas-theme.js?v=20261128"></script>
   <script src="assets/js/contact.js"></script>
   <!-- <script src="assets/js/snow.js"></script> -->
 </body>
