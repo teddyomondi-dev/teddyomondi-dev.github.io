@@ -45,12 +45,12 @@ body::after {
 @keyframes borderGlow {
   0% {
     border-color: rgba(255, 255, 255, 0.2);
-    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    box-shadow: inset 0 0 clamp(100px, 18vw, 280px) clamp(18px, 7vw, 96px) rgba(0, 0, 0, 0.68), 0 0 15px rgba(255, 255, 255, 0.2);
   }
 
   100% {
     border-color: rgba(255, 255, 255, 0.4);
-    box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+    box-shadow: inset 0 0 clamp(100px, 18vw, 280px) clamp(18px, 7vw, 96px) rgba(0, 0, 0, 0.68), 0 0 30px rgba(255, 255, 255, 0.4);
   }
 }
 
@@ -5536,12 +5536,12 @@ body.festive-theme .detail-item:hover {
 @keyframes festiveFrameGlow {
   from {
     border-color: rgba(139, 211, 255, 0.22);
-    box-shadow: 0 0 16px rgba(80, 140, 255, 0.24), inset 0 0 18px rgba(217, 181, 91, 0.08);
+    box-shadow: inset 0 0 clamp(100px, 18vw, 280px) clamp(18px, 7vw, 96px) rgba(0, 0, 0, 0.68), 0 0 16px rgba(80, 140, 255, 0.24), inset 0 0 18px rgba(217, 181, 91, 0.08);
   }
 
   to {
     border-color: rgba(255, 242, 168, 0.36);
-    box-shadow: 0 0 26px rgba(255, 242, 168, 0.3), inset 0 0 24px rgba(139, 211, 255, 0.12);
+    box-shadow: inset 0 0 clamp(100px, 18vw, 280px) clamp(18px, 7vw, 96px) rgba(0, 0, 0, 0.68), 0 0 26px rgba(255, 242, 168, 0.3), inset 0 0 24px rgba(139, 211, 255, 0.12);
   }
 }
 
@@ -6230,7 +6230,8 @@ body:has(#header.header-tops:not(.header-top)) .mobile-nav .active > a {
 .christmas-toggle {
   position: fixed;
   top: 22px;
-  right: clamp(18px, 3vw, 42px);
+  left: clamp(18px, 3vw, 42px);
+  right: auto;
   z-index: 10010;
   display: inline-flex;
   align-items: center;
@@ -6301,18 +6302,122 @@ body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .
 @media (max-width: 991px) {
   .christmas-toggle {
     top: 18px;
-    right: 62px;
+    left: 18px;
   }
 }
 
 @media (max-width: 575px) {
   .christmas-toggle {
     top: 16px;
-    right: 54px;
+    left: 14px;
     min-height: 34px;
     gap: 6px;
     padding-left: 9px;
     font-size: 0.58rem;
     letter-spacing: 0.08em;
   }
+}
+
+/* Winter-night theme with a transparent Three.js snow and tree layer. */
+.christmas-three-scene {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.82;
+}
+
+body.festive-theme {
+  background-color: #030912;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(34, 79, 112, 0.17), transparent 52%),
+    radial-gradient(ellipse at 100% 92%, rgba(21, 91, 67, 0.1), transparent 34%);
+  background-attachment: fixed;
+}
+
+body.festive-theme::before {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.82) 0 1px, transparent 2px),
+    radial-gradient(circle at 36% 52%, rgba(177, 220, 255, 0.7) 0 1px, transparent 2px),
+    radial-gradient(circle at 74% 30%, rgba(255, 255, 255, 0.76) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 72%, rgba(255, 237, 190, 0.68) 0 1px, transparent 2px),
+    linear-gradient(32deg, rgb(8, 12, 18) 30px, transparent);
+  background-size: 180px 180px, 240px 240px, 210px 210px, 260px 260px, 60px 60px;
+  background-position: 0 0, 40px 80px, 110px 20px, 20px 140px, -5px -5px;
+  animation: none;
+}
+
+body.festive-theme::after {
+  border-color: rgba(176, 218, 244, 0.3);
+  box-shadow: 0 0 22px rgba(80, 150, 190, 0.22), inset 0 0 28px rgba(217, 181, 91, 0.08);
+  animation: festiveFrameGlow 7s ease-in-out infinite alternate;
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .letter {
+  -webkit-text-stroke-color: #c6e8fa;
+  text-shadow: 0 0 8px rgba(139, 211, 255, 0.8), 0 0 26px rgba(70, 160, 210, 0.45);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .letter::before {
+  -webkit-text-stroke-color: rgba(255, 227, 160, 0.72);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .neon-line-inner {
+  border-color: #c5e9f4;
+  box-shadow: 0 0 6px rgba(145, 219, 242, 0.9), 0 0 18px rgba(202, 160, 83, 0.32);
+}
+
+body.festive-theme #header.header-tops:not(.header-top) .uiverse-title-pattern .caption {
+  color: #ffe5a6;
+  text-shadow: 0 0 10px rgba(255, 223, 147, 0.66), 0 0 24px rgba(153, 54, 51, 0.3);
+}
+
+body.festive-theme .nav-menu a:before {
+  background: linear-gradient(90deg, transparent, #8bd3ff, #ffe5a6, #a7434b, transparent);
+  box-shadow: 0 0 14px rgba(255, 229, 166, 0.54);
+}
+
+body.festive-theme .nav-menu a:hover,
+body.festive-theme .nav-menu .active > a,
+body.festive-theme .nav-menu li:hover > a {
+  color: #ffe5a6;
+  text-shadow: 0 0 12px rgba(255, 229, 166, 0.58);
+}
+
+body.festive-theme .home-btn-primary,
+body.festive-theme .btn-primary,
+body.festive-theme .contact-primary-cta {
+  border-color: rgba(255, 229, 166, 0.56);
+  background: linear-gradient(135deg, rgba(20, 78, 62, 0.96), rgba(131, 42, 51, 0.9));
+  box-shadow: 0 0 22px rgba(139, 211, 255, 0.16);
+}
+
+body.festive-theme .christmas-toggle {
+  color: #ffe5a6;
+  border-left-color: rgba(255, 229, 166, 0.72);
+}
+
+body.festive-theme .christmas-toggle-icon {
+  color: #8bd3ff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-three-scene {
+    display: none;
+  }
+}
+
+/* Keep home page interface text aligned with the system sans-serif used site-wide. */
+#header.header-tops:not(.header-top) .nav-menu,
+#header.header-tops:not(.header-top) .nav-menu a,
+#header.header-tops:not(.header-top) .home-eyebrow,
+#header.header-tops:not(.header-top) .home-actions,
+#header.header-tops:not(.header-top) .home-actions .home-btn,
+#header.header-tops:not(.header-top) .home-social-links,
+#header.header-tops:not(.header-top) .home-social-links a,
+#header.header-tops:not(.header-top) .scroll-cue,
+#header.header-tops:not(.header-top) .uiverse-title-pattern .caption {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
