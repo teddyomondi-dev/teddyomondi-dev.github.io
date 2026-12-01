@@ -7,6 +7,17 @@
    Shared / Global Styles
    ===================================================== */
 
+:root {
+  --portfolio-shell-border: rgba(111, 163, 255, 0.18);
+  --portfolio-shell-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+  --portfolio-card-border: rgba(111, 163, 255, 0.18);
+  --portfolio-card-hover-border: rgba(111, 163, 255, 0.48);
+  --portfolio-card-radius: 0;
+  --portfolio-card-transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  --portfolio-card-hover-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
+  --portfolio-heading-shadow: 4px 4px 24px rgba(0, 0, 255, 0.36);
+}
+
 body {
   width: 100%;
   height: 100%;
@@ -20,9 +31,7 @@ body::before {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-image: linear-gradient(32deg,
-      rgb(8, 8, 8) 30px,
-      transparent);
+  background-image: linear-gradient(32deg, rgb(8, 8, 8) 30px, transparent);
   background-size: 60px 60px;
   background-position: -5px -5px;
   z-index: -1;
@@ -1531,17 +1540,12 @@ section .container {
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.38), rgba(8, 14, 42, 0.72)),
     rgba(6, 10, 28, 0.72);
-  border: 1px solid rgba(111, 163, 255, 0.16);
   box-shadow: 0 16px 44px rgba(0, 0, 0, 0.26);
-  border-radius: 0;
   padding: clamp(18px, 3vw, 34px);
-  transition: border-color 0.32s ease, box-shadow 0.32s ease;
 }
 
 .about-me .content:hover {
   transform: none;
-  border-color: rgba(111, 163, 255, 0.38);
-  box-shadow: 0 18px 54px rgba(0, 0, 0, 0.32);
 }
 
 .about .about-skills {
@@ -1592,8 +1596,6 @@ section .container {
 .about .about-skills .skill-item {
   position: relative;
   padding: 16px 16px 15px;
-  border-radius: 0;
-  border-color: rgba(111, 163, 255, 0.16);
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.36), rgba(8, 14, 42, 0.72)),
     rgba(255, 255, 255, 0.035);
@@ -1602,9 +1604,7 @@ section .container {
 
 .about .about-skills .skill-item:hover {
   transform: translateY(-3px);
-  border-color: rgba(111, 163, 255, 0.46);
   background: rgba(0, 0, 255, 0.08);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
 }
 
 .about .about-skills .progress {
@@ -1635,19 +1635,15 @@ section .container {
   display: block;
   width: 100%;
   max-height: 460px;
-  border-radius: 0;
-  border: 1px solid rgba(111, 163, 255, 0.28);
   box-shadow: 0 20px 48px rgba(0, 0, 0, 0.32);
   aspect-ratio: 3 / 4;
   object-fit: cover;
   filter: grayscale(0.14) contrast(1.08) saturate(0.92);
-  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, filter 0.35s ease;
+  transition: transform 0.35s ease, filter 0.35s ease;
 }
 
 .profile-photo:hover {
   transform: translateY(-4px);
-  border-color: rgba(111, 163, 255, 0.68);
-  box-shadow: 0 24px 58px rgba(0, 0, 0, 0.38);
   filter: grayscale(0) contrast(1.08) saturate(1.05);
 }
 
@@ -1700,8 +1696,6 @@ section .container {
   align-items: center;
   gap: 14px;
   min-height: 88px;
-  border-radius: 0;
-  border: 1px solid rgba(111, 163, 255, 0.16);
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.36), rgba(8, 14, 42, 0.72)),
     rgba(255, 255, 255, 0.035);
@@ -1709,7 +1703,6 @@ section .container {
   opacity: 1 !important;
   padding: 14px;
   animation: aboutRise 0.55s ease both;
-  transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
 }
 
 .detail-item:nth-child(1) { animation-delay: 0.06s; }
@@ -1724,9 +1717,7 @@ section .container {
 .detail-item:hover,
 .detail-item:focus {
   transform: translateY(-4px);
-  border-color: rgba(111, 163, 255, 0.48);
   background: rgba(0, 0, 255, 0.08);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
   outline: none;
 }
 
@@ -1927,11 +1918,10 @@ section .container {
   position: relative;
   min-height: 172px;
   padding: 18px;
-  border: 1px solid rgba(111, 163, 255, 0.16);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.02));
   box-shadow: none;
-  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+  transition: background 0.28s ease;
 }
 
 .skill-focus-card::before {
@@ -1944,10 +1934,8 @@ section .container {
 
 .skill-focus-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(111, 163, 255, 0.48);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
 }
 
 .skill-focus-icon {
@@ -2127,8 +2115,6 @@ section .container {
 .MyOrbit .review-card,
 .MyOrbit .spotify-playlist {
   position: relative;
-  border-radius: 0;
-  border: 1px solid rgba(111, 163, 255, 0.34);
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.7), rgba(8, 14, 42, 0.92)),
     #050916;
@@ -2141,7 +2127,7 @@ section .container {
   padding: clamp(18px, 2vw, 26px);
   min-height: 260px;
   animation: aboutRise 0.55s ease both;
-  transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  transition: transform 0.28s ease, background 0.28s ease;
 }
 
 .MyOrbit .orbit-card::before,
@@ -2230,11 +2216,9 @@ section .container {
 .MyOrbit .orbit-card:hover,
 .MyOrbit .review-card:hover {
   transform: translateY(-5px);
-  border-color: rgba(111, 163, 255, 0.52);
   background:
     linear-gradient(180deg, rgba(31, 66, 190, 0.78), rgba(8, 14, 42, 0.96)),
     #050916;
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
 }
 
 .MyOrbit .orbit-header {
@@ -3777,13 +3761,11 @@ section .container {
   position: relative;
   margin: 0 0 18px;
   padding: clamp(18px, 2.2vw, 26px);
-  border: 1px solid rgba(111, 163, 255, 0.16);
-  border-left: 1px solid rgba(111, 163, 255, 0.34);
   background: rgba(0, 0, 0, 0.18);
   box-shadow: 0 16px 44px rgba(0, 0, 0, 0.26);
   opacity: 0;
   animation: resumeRise 0.55s ease both;
-  transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  transition: transform 0.28s ease, background 0.28s ease;
 }
 
 .resume .resume-item:nth-of-type(1) { animation-delay: 0.06s; }
@@ -3793,9 +3775,7 @@ section .container {
 
 .resume .resume-item:hover {
   transform: translateY(-4px);
-  border-color: rgba(111, 163, 255, 0.48);
   background: rgba(0, 0, 255, 0.08);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
 }
 
 .resume .resume-item::before {
@@ -4042,8 +4022,6 @@ section .container {
 
 .contact-card {
   min-height: 260px;
-  border-radius: 0;
-  border: 1px solid rgba(111, 163, 255, 0.16);
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.5), rgba(8, 14, 42, 0.82)),
     #050916;
@@ -4052,7 +4030,7 @@ section .container {
   padding: clamp(20px, 2.5vw, 30px);
   opacity: 1 !important;
   animation: contactRise 0.55s ease both;
-  transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  transition: transform 0.28s ease, background 0.28s ease;
 }
 
 .contact-card:nth-child(1) { animation-delay: 0.06s; }
@@ -4062,15 +4040,11 @@ section .container {
 
 .contact-card:hover {
   transform: translateY(-4px);
-  border-color: rgba(111, 163, 255, 0.48);
   background: rgba(0, 0, 255, 0.08);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
 }
 
 .contact-card:focus {
   outline: none;
-  border-color: rgba(111, 163, 255, 0.68);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
 }
 
 .contact-icon-box {
@@ -4346,8 +4320,6 @@ section .container {
   display: flex;
   flex-direction: column;
   min-height: 100%;
-  border-radius: 0;
-  border: 1px solid rgba(111, 163, 255, 0.16);
   background:
     linear-gradient(180deg, rgba(28, 48, 120, 0.5), rgba(8, 14, 42, 0.82)),
     #050916;
@@ -4356,7 +4328,7 @@ section .container {
   padding: clamp(20px, 2.5vw, 30px);
   opacity: 1 !important;
   animation: serviceRise 0.55s ease both;
-  transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease, box-shadow 0.28s ease;
+  transition: transform 0.28s ease, background 0.28s ease;
 }
 
 .service-box:nth-child(1) { animation-delay: 0.04s; }
@@ -4371,9 +4343,7 @@ section .container {
 
 .service-box:hover {
   transform: translateY(-4px);
-  border-color: rgba(111, 163, 255, 0.48);
   background: rgba(0, 0, 255, 0.08);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.34);
 }
 
 .service-icon {
@@ -4545,7 +4515,6 @@ section .container {
   display: grid;
   grid-template-columns: minmax(240px, 0.86fr) minmax(0, 1.14fr);
   min-height: 430px;
-  border: 1px solid rgba(111, 163, 255, 0.18);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018));
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.3);
@@ -4976,8 +4945,6 @@ section .container {
   flex-direction: column;
   height: 100%;
   min-height: 540px;
-  border: 1px solid rgba(100, 125, 255, 0.17);
-  border-radius: 0;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.02));
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
   overflow: hidden;
@@ -5007,8 +4974,6 @@ section .container {
 
 .projects .project-card:hover {
   transform: translateY(-8px);
-  border-color: rgba(106, 135, 255, 0.48);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.34);
 }
 
 .projects .featured-project {
@@ -5338,50 +5303,64 @@ section .container {
   }
 }
 
+/* Shared frame and interaction tokens for reusable portfolio cards and panels. */
+:is(
+  .about-me .content,
+  .about .about-skills,
+  .about .about-skills .skill-item,
+  .skill-focus-card,
+  .detail-item,
+  .profile-photo,
+  .MyOrbit .orbit-card,
+  .MyOrbit .review-card,
+  .MyOrbit .spotify-playlist,
+  .MyOrbit .featured-building,
+  .resume .resume-item,
+  .contact-intro,
+  .contact-card,
+  .contact-primary-cta,
+  .services-intro,
+  .service-box,
+  .featured-post,
+  .projects .project-card
+) {
+  border: 1px solid var(--portfolio-card-border);
+  border-radius: var(--portfolio-card-radius);
+  transition: var(--portfolio-card-transition);
+}
+
+:is(
+  .about-me .content,
+  .about .about-skills,
+  .about .about-skills .skill-item,
+  .skill-focus-card,
+  .detail-item,
+  .profile-photo,
+  .MyOrbit .orbit-card,
+  .MyOrbit .review-card,
+  .MyOrbit .spotify-playlist,
+  .MyOrbit .featured-building,
+  .resume .resume-item,
+  .contact-intro,
+  .contact-card,
+  .contact-primary-cta,
+  .services-intro,
+  .service-box,
+  .featured-post,
+  .projects .project-card
+):is(:hover, :focus, :focus-within) {
+  border-color: var(--portfolio-card-hover-border);
+  box-shadow: var(--portfolio-card-hover-shadow);
+}
+
 /* =====================================================
    Festive Preview Theme
    Remove the festive-theme class on body to disable.
    ===================================================== */
 
-body.festive-theme {
-  background: #02040a;
-}
-
-body.festive-theme::before {
-  background-image:
-    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.9) 0 1px, transparent 2px),
-    radial-gradient(circle at 36% 52%, rgba(255, 255, 255, 0.72) 0 1px, transparent 2px),
-    radial-gradient(circle at 74% 30%, rgba(255, 255, 255, 0.86) 0 1px, transparent 2px),
-    radial-gradient(circle at 88% 72%, rgba(255, 255, 255, 0.66) 0 1px, transparent 2px),
-    linear-gradient(32deg, rgb(8, 8, 12) 30px, transparent);
-  background-size: 180px 180px, 240px 240px, 210px 210px, 260px 260px, 60px 60px;
-  background-position: 0 0, 40px 80px, 110px 20px, 20px 140px, -5px -5px;
-  animation: festiveSnowDrift 38s linear infinite;
-}
-
-body.festive-theme::after {
-  border-color: rgba(166, 211, 255, 0.3);
-  box-shadow:
-    0 0 18px rgba(80, 140, 255, 0.3),
-    inset 0 0 22px rgba(217, 181, 91, 0.12);
-  animation: festiveFrameGlow 5.4s ease-in-out infinite alternate;
-}
-
 body.festive-theme .scroll-progress span {
   background: linear-gradient(90deg, #8bd3ff, #fff2a8, #ff5b5b);
   box-shadow: 0 0 16px rgba(255, 242, 168, 0.48);
-}
-
-body.festive-theme .nav-menu a:before {
-  background: linear-gradient(90deg, transparent, #8bd3ff, #fff2a8, #ff5b5b, transparent);
-  box-shadow: 0 0 14px rgba(255, 242, 168, 0.76);
-}
-
-body.festive-theme .nav-menu a:hover,
-body.festive-theme .nav-menu .active>a,
-body.festive-theme .nav-menu li:hover>a {
-  color: #fff2a8;
-  text-shadow: 0 0 14px rgba(255, 242, 168, 0.62);
 }
 
 body.festive-theme #header.header-tops:not(.header-top)::before {
@@ -5405,14 +5384,6 @@ body.festive-theme .home-subtitle {
   color: rgba(255, 255, 255, 0.88);
 }
 
-body.festive-theme .home-btn-primary,
-body.festive-theme .btn-primary,
-body.festive-theme .contact-primary-cta {
-  border-color: rgba(255, 242, 168, 0.58);
-  background: linear-gradient(135deg, rgba(20, 74, 168, 0.92), rgba(160, 38, 48, 0.78));
-  box-shadow: 0 0 26px rgba(255, 242, 168, 0.18);
-}
-
 body.festive-theme .home-btn-secondary,
 body.festive-theme .btn-outline,
 body.festive-theme .btn-about-outline,
@@ -5420,24 +5391,6 @@ body.festive-theme .service-cta,
 body.festive-theme .filter-btn {
   border-color: rgba(139, 211, 255, 0.34);
   box-shadow: inset 0 0 18px rgba(139, 211, 255, 0.06);
-}
-
-body.festive-theme .about .about-me.container,
-body.festive-theme .MyOrbit>.container,
-body.festive-theme .resume>.container,
-body.festive-theme .contact>.container,
-body.festive-theme .services>.container,
-body.festive-theme .blog>.container,
-body.festive-theme .projects.section-show>.container {
-  border-color: rgba(139, 211, 255, 0.24);
-  background:
-    radial-gradient(circle at 9% 12%, rgba(255, 242, 168, 0.13), transparent 26%),
-    radial-gradient(circle at 88% 10%, rgba(255, 91, 91, 0.1), transparent 24%),
-    radial-gradient(circle at 50% 100%, rgba(139, 211, 255, 0.1), transparent 34%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018));
-  box-shadow:
-    inset 0 0 84px rgba(139, 211, 255, 0.07),
-    0 18px 52px rgba(0, 0, 0, 0.38);
 }
 
 body.festive-theme .about .about-me.container::before,
@@ -5501,32 +5454,6 @@ body.festive-theme .projects>.container::after {
     0 0 18px rgba(255, 242, 168, 0.18);
 }
 
-body.festive-theme .featured-post,
-body.festive-theme .project-card,
-body.festive-theme .service-box,
-body.festive-theme .contact-card,
-body.festive-theme .resume-item,
-body.festive-theme .skill-focus-card,
-body.festive-theme .detail-item,
-body.festive-theme .orbit-card,
-body.festive-theme .featured-building {
-  border-color: rgba(139, 211, 255, 0.2);
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018)),
-    radial-gradient(circle at 8% 0%, rgba(255, 242, 168, 0.1), transparent 34%);
-}
-
-body.festive-theme .featured-post:hover,
-body.festive-theme .project-card:hover,
-body.festive-theme .service-box:hover,
-body.festive-theme .contact-card:hover,
-body.festive-theme .resume-item:hover,
-body.festive-theme .skill-focus-card:hover,
-body.festive-theme .detail-item:hover {
-  border-color: rgba(255, 242, 168, 0.44);
-  box-shadow: 0 0 28px rgba(255, 242, 168, 0.16), 0 18px 42px rgba(0, 0, 0, 0.3);
-}
-
 @keyframes festiveSnowDrift {
   to {
     background-position: 0 180px, 40px 320px, 110px 230px, 20px 400px, -5px -5px;
@@ -5580,10 +5507,10 @@ body.festive-theme .detail-item:hover {
   margin-left: auto;
   margin-right: auto;
   overflow: hidden;
-  border: 1px solid rgba(111, 163, 255, 0.18);
+  border: 1px solid var(--portfolio-shell-border);
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
-  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+  box-shadow: var(--portfolio-shell-shadow);
   padding: clamp(26px, 4vw, 52px);
 }
 
@@ -5618,7 +5545,7 @@ body.festive-theme .detail-item:hover {
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  text-shadow: 4px 4px 24px rgba(0, 0, 255, 0.36);
+  text-shadow: var(--portfolio-heading-shadow);
   filter: blur(1px);
   opacity: 0.24;
   pointer-events: none;
@@ -6124,33 +6051,6 @@ body.festive-theme .detail-item:hover {
   }
 }
 
-/* Homepage links: crisp neon type and lines, with transparent surfaces. */
-#header.header-tops:not(.header-top) .nav-menu a {
-  padding: 10px 8px;
-  color: rgba(224, 234, 255, 0.78);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-shadow: 0 0 10px rgba(0, 0, 255, 0.16);
-  background: transparent;
-}
-
-#header.header-tops:not(.header-top) .nav-menu a::after {
-  display: none;
-}
-
-#header.header-tops:not(.header-top) .nav-menu a::before {
-  height: 1px;
-  background: linear-gradient(90deg, transparent, #6fa3ff, #00f, transparent);
-}
-
-#header.header-tops:not(.header-top) .nav-menu a:hover,
-#header.header-tops:not(.header-top) .nav-menu .active > a {
-  color: #fff;
-  text-shadow: 0 0 8px rgba(111, 163, 255, 0.95), 0 0 20px rgba(0, 0, 255, 0.65);
-  background: transparent;
-}
-
 #header.header-tops:not(.header-top) .home-actions .home-btn {
   min-height: 44px;
   padding: 12px 18px;
@@ -6420,4 +6320,169 @@ body.festive-theme .christmas-toggle-icon {
 #header.header-tops:not(.header-top) .scroll-cue,
 #header.header-tops:not(.header-top) .uiverse-title-pattern .caption {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Match the homepage navigation to the right-aligned interior-page header. */
+@media (min-width: 992px) {
+  #header.header-tops:not(.header-top) .nav-menu {
+    position: absolute;
+    top: clamp(16px, 4vh, 30px);
+    left: auto;
+    right: 1.75%;
+    width: min(940px, calc(100% - 72px));
+    margin: 0;
+    transform: none;
+    justify-content: flex-end;
+  }
+
+  #header.header-tops:not(.header-top) .nav-menu ul {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* Keep festive panel edges consistent across every portfolio section and card. */
+body.festive-theme .about .about-me.container,
+body.festive-theme .MyOrbit > .container,
+body.festive-theme .resume > .container,
+body.festive-theme .contact > .container,
+body.festive-theme .services > .container,
+body.festive-theme .blog > .container,
+body.festive-theme .projects > .container {
+  border-color: rgba(139, 211, 255, 0.24);
+  background:
+    radial-gradient(circle at 9% 12%, rgba(255, 242, 168, 0.13), transparent 26%),
+    radial-gradient(circle at 88% 10%, rgba(255, 91, 91, 0.1), transparent 24%),
+    radial-gradient(circle at 50% 100%, rgba(139, 211, 255, 0.1), transparent 34%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018));
+  box-shadow:
+    inset 0 0 84px rgba(139, 211, 255, 0.07),
+    0 18px 52px rgba(0, 0, 0, 0.38);
+}
+
+body.festive-theme :is(
+  .featured-post,
+  .project-card,
+  .service-box,
+  .contact-card,
+  .resume-item,
+  .skill-focus-card,
+  .detail-item,
+  .orbit-card,
+  .review-card,
+  .spotify-card,
+  .youtube-card,
+  .featured-building,
+  .about .content,
+  .about .skill-item,
+  .profile-photo,
+  .skill-toolbelt span,
+  .full-post-grid section,
+  .contact-primary-cta
+) {
+  border-color: rgba(139, 211, 255, 0.2);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.052), rgba(255, 255, 255, 0.018)),
+    radial-gradient(circle at 8% 0%, rgba(255, 242, 168, 0.1), transparent 34%);
+}
+
+body.festive-theme :is(
+  .featured-post,
+  .project-card,
+  .service-box,
+  .contact-card,
+  .resume-item,
+  .skill-focus-card,
+  .detail-item,
+  .orbit-card,
+  .review-card,
+  .spotify-card,
+  .youtube-card,
+  .featured-building,
+  .about .content,
+  .about .skill-item,
+  .profile-photo,
+  .skill-toolbelt span,
+  .full-post-grid section,
+  .contact-primary-cta
+):is(:hover, :focus-within) {
+  border-color: rgba(255, 229, 166, 0.5);
+  box-shadow: 0 0 24px rgba(255, 229, 166, 0.14), 0 18px 42px rgba(0, 0, 0, 0.3);
+}
+
+/* The About skills block is a separate panel inside the About section shell. */
+body.festive-theme .about .about-skills {
+  border-color: rgba(139, 211, 255, 0.24);
+  border-top-color: rgba(255, 229, 166, 0.42);
+  background:
+    radial-gradient(circle at 9% 12%, rgba(255, 242, 168, 0.1), transparent 28%),
+    radial-gradient(circle at 92% 0%, rgba(139, 211, 255, 0.1), transparent 32%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015)),
+    rgba(5, 10, 18, 0.84);
+  box-shadow: inset 0 0 54px rgba(139, 211, 255, 0.045), 0 18px 48px rgba(0, 0, 0, 0.34);
+}
+
+body.festive-theme .about .about-skills .section-title h1 {
+  text-shadow: 0 0 18px rgba(139, 211, 255, 0.3), 0 0 28px rgba(255, 229, 166, 0.14);
+}
+
+body.festive-theme .about .about-skills .section-title::after,
+body.festive-theme .about .about-skills .skill-percent {
+  color: #ffe5a6;
+}
+
+body.festive-theme .about .about-skills .skill-item {
+  border: 1px solid rgba(139, 211, 255, 0.2);
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
+}
+
+body.festive-theme .about .about-skills .skill-item:is(:hover, :focus-within) {
+  border-color: rgba(255, 229, 166, 0.5);
+  background: linear-gradient(145deg, rgba(255, 229, 166, 0.09), rgba(139, 211, 255, 0.035));
+  box-shadow: 0 0 24px rgba(255, 229, 166, 0.14), 0 12px 28px rgba(0, 0, 0, 0.28);
+}
+
+body.festive-theme .about .about-skills .progress-bar {
+  background: linear-gradient(90deg, #8bd3ff, #ffe5a6, #a7434b);
+}
+
+body.festive-theme .about .about-skills .skills-title::before {
+  background: #8bd3ff;
+  box-shadow: 0 0 10px rgba(139, 211, 255, 0.55);
+}
+
+body.festive-theme .about .about-skills .skills-title::after {
+  background: linear-gradient(90deg, #8bd3ff, rgba(255, 229, 166, 0.6), transparent);
+}
+
+body.festive-theme .about .about-me .content {
+  background:
+    radial-gradient(circle at 92% 0%, rgba(139, 211, 255, 0.09), transparent 34%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012)),
+    rgba(5, 10, 18, 0.86);
+}
+
+body.festive-theme .about .about-me .content h3 {
+  color: #c5e9f4;
+  text-shadow: 0 0 16px rgba(139, 211, 255, 0.34), 0 0 26px rgba(255, 229, 166, 0.12);
+}
+
+body.festive-theme .about-photo-frame::before {
+  border-color: rgba(139, 211, 255, 0.34);
+  background: linear-gradient(135deg, rgba(139, 211, 255, 0.14), rgba(255, 229, 166, 0.05) 48%, transparent 72%);
+}
+
+body.festive-theme .about .detail-item .icon-box {
+  border-color: rgba(139, 211, 255, 0.3);
+  background: rgba(139, 211, 255, 0.1);
+}
+
+body.festive-theme .about .detail-item .icon-box i {
+  color: #c5e9f4;
+}
+
+body.festive-theme .about .skill-toolbelt span:is(:hover, :focus-visible) {
+  border-color: rgba(255, 229, 166, 0.5);
+  background: rgba(255, 229, 166, 0.08);
+  box-shadow: 0 0 16px rgba(255, 229, 166, 0.12);
 }
