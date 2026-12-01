@@ -2384,43 +2384,50 @@ section .container {
   gap: 10px;
 }
 
-.year-selector-wrap {
+.year-review-top {
   display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.year-selector-wrap {
+  display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-top: 14px;
+  margin-top: 4px;
 }
 
 .year-selector-label {
+  margin: 0;
   color: rgba(231, 236, 255, 0.72);
-  font-size: 0.88rem;
-  letter-spacing: 0.04em;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
 .year-selector {
-  appearance: none;
-  -webkit-appearance: none;
-  background: rgba(18, 24, 50, 0.85);
+  color-scheme: dark;
+  background-color: rgba(18, 24, 50, 0.85);
   border: 1px solid rgba(111, 163, 255, 0.28);
-  border-radius: 8px;
+  border-radius: 999px;
   color: #e7ecff;
-  font-size: 0.95rem;
-  font-weight: 600;
-  padding: 7px 36px 7px 14px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 8px 16px;
   cursor: pointer;
   outline: none;
-  letter-spacing: 0.06em;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%236fa3ff' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 12px center;
-  background-size: 10px;
-  transition: border-color 0.2s;
+  letter-spacing: 0.08em;
+  transition: border-color 0.2s, background-color 0.2s;
 }
 
 .year-selector:hover,
 .year-selector:focus {
-  border-color: rgba(111, 163, 255, 0.6);
+  border-color: rgba(111, 163, 255, 0.65);
+  background-color: rgba(24, 34, 68, 0.95);
 }
 
 .year-selector option {
@@ -2428,107 +2435,707 @@ section .container {
   color: #e7ecff;
 }
 
-/* ---- Coming Soon Block (2026) ---- */
-.coming-soon-block {
+/* =====================================================
+   2026 Year in Review — Game of Thrones (Westeros) Theme
+   ===================================================== */
+.year-2026-theme {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.recap26-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.recap26-hl-pill {
+  position: relative;
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 55, 0.36);
+  background:
+    linear-gradient(155deg, rgba(32, 23, 21, 0.92), rgba(14, 13, 18, 0.96));
+  padding: 14px 16px;
+  box-shadow: inset 0 1px 0 rgba(240, 207, 123, 0.14);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.recap26-hl-pill:hover {
+  transform: translateY(-2px);
+  border-color: rgba(240, 207, 123, 0.68);
+}
+
+.recap26-hl-pill.is-pending {
+  border-color: rgba(148, 178, 168, 0.42);
+  border-style: dashed;
+  background:
+    linear-gradient(155deg, rgba(16, 28, 29, 0.92), rgba(11, 16, 22, 0.96));
+}
+
+.recap26-hl-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d4af37;
+}
+
+.recap26-hl-pill.is-pending .recap26-hl-label {
+  color: #9dd6c0;
+}
+
+.recap26-hl-value {
+  display: block;
+  margin-top: 6px;
+  color: #f6efe0;
+  font-size: clamp(0.98rem, 1.5vw, 1.18rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.recap26-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.58fr) minmax(0, 0.92fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.recap26-card {
+  position: relative;
+  border-radius: 8px;
+  border: 1.5px solid rgba(212, 175, 55, 0.48);
+  outline: 1px solid rgba(212, 175, 55, 0.16);
+  outline-offset: -7px;
+  padding: clamp(20px, 2.4vw, 28px);
+  color: #f3ebd9;
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* House Targaryen / Valyrian Gold & Dragonfire for YouTube 2026 */
+.recap26-youtube {
+  background:
+    radial-gradient(circle at 92% 6%, rgba(185, 28, 28, 0.22) 0%, transparent 38%),
+    radial-gradient(circle at 8% 94%, rgba(212, 175, 55, 0.14) 0%, transparent 42%),
+    linear-gradient(160deg, #1b1114 0%, #110f15 55%, #19140f 100%);
+}
+
+/* Night's Watch / House Stark Frost & Silver for Spotify Coming Soon */
+.recap26-spotify {
+  border-color: rgba(148, 178, 168, 0.45);
+  outline-color: rgba(148, 178, 168, 0.15);
+  background:
+    radial-gradient(circle at 88% 8%, rgba(56, 178, 123, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 10% 92%, rgba(148, 178, 168, 0.14) 0%, transparent 44%),
+    linear-gradient(160deg, #10191a 0%, #0d1117 55%, #121b1e 100%);
+}
+
+.recap26-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(135deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(212, 175, 55, 0.03) 25%, transparent 25%);
+  background-size: 28px 28px;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.recap26-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.recap26-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.24);
+}
+
+.recap26-spotify .recap26-card-head {
+  border-bottom-color: rgba(148, 178, 168, 0.24);
+}
+
+.recap26-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.recap26-brand-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(212, 175, 55, 0.55);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  background: linear-gradient(145deg, #241719, #120d10);
+}
+
+.recap26-brand-icon.yt {
+  color: #e6b84c;
+}
+
+.recap26-brand-icon.sp {
+  border-color: rgba(148, 178, 168, 0.52);
+  background: linear-gradient(145deg, #162524, #0c1315);
+  color: #8ee0ba;
+}
+
+.recap26-year-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 2px 10px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: rgba(212, 175, 55, 0.12);
+  color: #f0cf7b;
+  margin-bottom: 4px;
+}
+
+.recap26-spotify .recap26-year-pill {
+  border-color: rgba(148, 178, 168, 0.4);
+  background: rgba(56, 178, 123, 0.12);
+  color: #a9e9cb;
+}
+
+.recap26-brand h3 {
+  margin: 0;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #f8f1e3;
+  letter-spacing: 0.04em;
+}
+
+.recap26-source-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.72rem;
+  color: rgba(243, 235, 217, 0.78);
+  background: rgba(0, 0, 0, 0.34);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 4px;
+  padding: 5px 11px;
+}
+
+.recap26-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: rgba(56, 178, 123, 0.16);
+  color: #a9e9cb;
+  border: 1px solid rgba(148, 178, 168, 0.48);
+  border-radius: 4px;
+  padding: 5px 11px;
+}
+
+.recap26-yt-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.recap26-panel {
+  border-radius: 6px;
+  border: 1px solid rgba(212, 175, 55, 0.24);
+  border-top: 2px solid rgba(212, 175, 55, 0.55);
+  background: rgba(16, 13, 18, 0.78);
+  padding: 15px;
+}
+
+.recap26-pill-title {
+  margin-bottom: 12px;
+}
+
+.recap26-pill-title span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 12px;
+  border-radius: 3px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.16), rgba(158, 27, 27, 0.14));
+  color: #f2d482;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.recap26-rank-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recap26-rank-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.91rem;
+  font-weight: 600;
+  color: #f3ebd9;
+  padding: 6px 9px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+}
+
+.recap26-num {
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  background: rgba(24, 19, 24, 0.95);
+  color: #e6c670;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.recap26-num.is-crown {
+  border-color: #d4af37;
+  background: linear-gradient(145deg, #d4af37, #9c751c);
+  color: #15100c;
+}
+
+.recap26-inline-icon {
+  font-size: 0.76rem;
+  color: rgba(212, 175, 55, 0.75);
+  margin-right: 5px;
+}
+
+.recap26-rank-text {
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.recap26-rank-text small {
+  font-weight: 500;
+  color: rgba(243, 235, 217, 0.62);
+}
+
+.recap26-rank-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #f8f1e3;
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.recap26-rank-link i.fa-arrow-up-right-from-square {
+  font-size: 0.66rem;
+  color: rgba(212, 175, 55, 0.7);
+}
+
+.recap26-rank-link:hover {
+  color: #f0cf7b;
+  text-decoration: underline;
+}
+
+/* Forged Banner Bars (Genres) */
+.recap26-cassette-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recap26-cassette {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.recap26-cassette-bar {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 12px;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  overflow: hidden;
+  background: rgba(12, 10, 14, 0.85);
+}
+
+.recap26-cassette-bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: calc(var(--pct, 10%) * 2.4);
+  max-width: 100%;
+  opacity: 0.85;
+  z-index: 0;
+}
+
+.recap26-cassette.genre-pop .recap26-cassette-bar::before {
+  background: linear-gradient(90deg, rgba(212, 175, 55, 0.5), rgba(180, 128, 28, 0.28));
+}
+
+.recap26-cassette.genre-hiphop .recap26-cassette-bar::before {
+  background: linear-gradient(90deg, rgba(185, 28, 28, 0.55), rgba(127, 29, 29, 0.3));
+}
+
+.recap26-cassette.genre-rnb .recap26-cassette-bar::before {
+  background: linear-gradient(90deg, rgba(148, 163, 184, 0.45), rgba(100, 116, 139, 0.24));
+}
+
+.recap26-cassette.genre-indie .recap26-cassette-bar::before {
+  background: linear-gradient(90deg, rgba(52, 168, 118, 0.5), rgba(22, 101, 52, 0.26));
+}
+
+.recap26-cassette.genre-electronic .recap26-cassette-bar::before {
+  background: linear-gradient(90deg, rgba(147, 112, 219, 0.5), rgba(88, 28, 135, 0.28));
+}
+
+.recap26-genre-name,
+.recap26-genre-pct {
+  position: relative;
+  z-index: 1;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #f6efe0;
+}
+
+.recap26-genre-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.recap26-genre-name i {
+  font-size: 0.76rem;
+  color: #e6c670;
+}
+
+.recap26-genre-pct {
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 2px 8px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.42);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  color: #f3ebd9;
+}
+
+.recap26-genre-pct.is-top {
+  background: #d4af37;
+  border-color: #f0cf7b;
+  color: #140f0a;
+}
+
+/* Alignment & Listening Seal */
+.recap26-meta-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.recap26-alignment-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #f6e1a4;
+  background: linear-gradient(90deg, rgba(158, 27, 27, 0.35), rgba(212, 175, 55, 0.2));
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  border-radius: 4px;
+  padding: 7px 12px;
+}
+
+.recap26-alignment-body p {
+  margin: 9px 0 0;
+  font-size: 0.88rem;
+  color: rgba(243, 235, 217, 0.78);
+  line-height: 1.45;
+}
+
+.recap26-time {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: clamp(40px, 6vw, 80px) 24px;
-  border: 1px solid rgba(111, 163, 255, 0.14);
-  border-radius: 18px;
-  background: rgba(10, 14, 36, 0.6);
-  backdrop-filter: blur(8px);
-  margin-bottom: 24px;
+  gap: 12px;
+  flex: 1;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.14), transparent 68%),
+    rgba(16, 13, 18, 0.85);
 }
 
-.cs-icon-row {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  margin-bottom: 22px;
+.recap26-time .recap26-pill-title {
+  margin-bottom: 0;
 }
 
-.cs-icon {
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.6rem;
+.recap26-starburst {
+  padding: 14px 24px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(212, 175, 55, 0.5);
+  outline: 1px dashed rgba(212, 175, 55, 0.28);
+  outline-offset: -5px;
+  background: rgba(12, 10, 14, 0.88);
 }
 
-.cs-icon.spotify-cs {
-  background: rgba(30, 215, 96, 0.12);
-  color: #1ed760;
+.recap26-seal-icon {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+  color: #d4af37;
 }
 
-.cs-icon.youtube-cs {
-  background: rgba(255, 0, 0, 0.12);
-  color: #ff4444;
+.recap26-starburst strong {
+  display: block;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
+  font-weight: 800;
+  line-height: 1;
+  color: #f6e1a4;
 }
 
-.cs-plus {
-  color: rgba(231, 236, 255, 0.4);
-  font-size: 1.4rem;
-  font-weight: 300;
-}
-
-.cs-title {
-  color: #fff;
-  font-size: clamp(1.3rem, 2.8vw, 2.1rem);
-  font-weight: 700;
+.recap26-starburst span {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin: 0 0 10px;
+  color: rgba(243, 235, 217, 0.72);
 }
 
-.cs-subtitle {
-  color: rgba(231, 236, 255, 0.65);
-  font-size: 0.97rem;
-  line-height: 1.65;
-  max-width: 540px;
-  margin: 0 0 24px;
+/* Realms of Sound (Countries) */
+.recap26-countries {
+  grid-column: span 2;
 }
 
-.cs-badges {
+.recap26-countries-head {
   display: flex;
-  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  justify-content: center;
-  margin-bottom: 20px;
+  gap: 8px 16px;
+  margin-bottom: 12px;
 }
 
-.cs-badge {
+.recap26-countries-head .recap26-pill-title {
+  margin-bottom: 0;
+}
+
+.recap26-countries-head p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: rgba(243, 235, 217, 0.72);
+}
+
+.recap26-country-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 10px;
+}
+
+.recap26-country-grid li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.22);
+}
+
+.recap26-country-grid li > div {
+  min-width: 0;
+}
+
+.recap26-country-grid strong {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #f8f1e3;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+.recap26-country-grid li > div > span {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.75rem;
+  color: rgba(212, 175, 55, 0.82);
+}
+
+/* Spotify 2026 Coming Soon Card (Winter is Coming) */
+.recap26-sp-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  flex: 1;
+}
+
+.recap26-sp-hero {
+  border-radius: 6px;
+  border: 1px dashed rgba(148, 178, 168, 0.42);
+  background: rgba(12, 20, 22, 0.78);
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.recap26-sp-burst {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 7px 18px;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-}
-
-.cs-badge.spotify-badge {
-  background: rgba(30, 215, 96, 0.1);
-  border: 1px solid rgba(30, 215, 96, 0.3);
-  color: #1ed760;
-}
-
-.cs-badge.youtube-badge {
-  background: rgba(255, 68, 68, 0.1);
-  border: 1px solid rgba(255, 68, 68, 0.3);
-  color: #ff4444;
-}
-
-.cs-countdown-label {
-  color: rgba(231, 236, 255, 0.4);
-  font-size: 0.82rem;
-  letter-spacing: 0.08em;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid rgba(148, 178, 168, 0.45);
+  background: rgba(56, 178, 123, 0.14);
+  color: #a9e9cb;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.76rem;
+  font-weight: 700;
   text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.recap26-sp-hero h4 {
+  margin: 0 0 8px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #f3f7f5;
+}
+
+.recap26-sp-hero p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: rgba(226, 236, 233, 0.72);
+}
+
+.recap26-sp-slots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.recap26-sp-slot {
+  border-radius: 5px;
+  border: 1px dashed rgba(148, 178, 168, 0.28);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 12px;
+}
+
+.recap26-sp-slot span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9dd6c0;
+}
+
+.recap26-sp-slot strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgba(243, 247, 245, 0.78);
+}
+
+.recap26-sp-footer {
+  text-align: center;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: rgba(169, 233, 203, 0.8);
+  padding-top: 10px;
+  border-top: 1px dashed rgba(148, 178, 168, 0.25);
+}
+
+@media (max-width: 1199px) {
+  .recap26-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 991px) {
+  .recap26-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .recap26-yt-body {
+    grid-template-columns: 1fr;
+  }
+
+  .recap26-countries {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 575px) {
+  .recap26-highlights,
+  .recap26-country-grid,
+  .recap26-sp-slots {
+    grid-template-columns: 1fr;
+  }
+
+  .recap26-card {
+    padding: 16px;
+    outline-offset: -5px;
+  }
 }
 
 .MyOrbit .review-highlights {

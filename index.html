@@ -18,11 +18,14 @@
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
 
 
   <!-- Template Main CSS File -->
-  <link href="assets/css/style.css?v=home-title-blue-20261115" rel="stylesheet">
+  <link href="assets/css/style.css?v=orbit-2026-got-v1" rel="stylesheet">
 </head>
 
 <body>
@@ -934,7 +937,7 @@
       <div class="section-title">
         <h2>My Orbit</h2>
         <p>Personal Dashboard</p>
-        <span class="orbit-updated">Last updated: April 30, 2026</span>
+        <span class="orbit-updated">Last updated: December 1, 2026</span>
       </div>
 
       <!-- Orbit Grid -->
@@ -1125,33 +1128,276 @@
         <!-- ======= Year in Review ======= -->
         <div class="year-in-review">
           <div class="section-title year-review-header">
-            <h1>Year in Review</h1>
-            <p class="review-intro">A compact snapshot of the music, artists, and listening habits that shaped my year.</p>
-            <!-- Year Selector Dropdown -->
-            <div class="year-selector-wrap">
-              <label for="year-select" class="year-selector-label"><i class="fas fa-calendar-alt"></i> Select Year</label>
-              <select id="year-select" class="year-selector" aria-label="Select year">
-                <option value="2026" selected>2026</option>
-                <option value="2025">2025</option>
-              </select>
+            <div class="year-review-top">
+              <div>
+                <h1 id="year-review-heading">Year 2026 in Review</h1>
+                <p class="review-intro">A compact snapshot of the music, artists, and listening habits that shaped my year.</p>
+              </div>
+              <!-- Year Selector Dropdown -->
+              <div class="year-selector-wrap">
+                <label for="year-select" class="year-selector-label"><i class="fas fa-calendar-alt"></i> Year</label>
+                <select id="year-select" class="year-selector" aria-label="Select year">
+                  <option value="2026" selected>2026</option>
+                  <option value="2025">2025</option>
+                </select>
+              </div>
             </div>
           </div>
 
-          <!-- ===== 2026 Content (Coming Soon) ===== -->
-          <div class="year-data" data-year="2026">
-            <div class="coming-soon-block" aria-label="2026 Wrapped coming soon">
-              <div class="cs-icon-row">
-                <span class="cs-icon spotify-cs"><i class="fab fa-spotify"></i></span>
-                <span class="cs-plus">+</span>
-                <span class="cs-icon youtube-cs"><i class="fab fa-youtube"></i></span>
+          <!-- ===== 2026 Content (Game of Thrones Theme) ===== -->
+          <div class="year-data year-2026-theme" data-year="2026">
+            <div class="recap26-highlights" aria-label="2026 review highlights">
+              <div class="recap26-hl-pill">
+                <span class="recap26-hl-label"><i class="fas fa-hourglass-half"></i> Listening Watch</span>
+                <strong class="recap26-hl-value">9,856 min</strong>
               </div>
-              <h2 class="cs-title">2026 Wrapped &amp; Recap</h2>
-              <p class="cs-subtitle">Spotify Wrapped and YouTube Recap 2026 haven't dropped yet — check back in December!</p>
-              <div class="cs-badges">
-                <span class="cs-badge spotify-badge"><i class="fab fa-spotify"></i> Spotify Wrapped 2026</span>
-                <span class="cs-badge youtube-badge"><i class="fab fa-youtube"></i> YouTube Recap 2026</span>
+              <div class="recap26-hl-pill">
+                <span class="recap26-hl-label"><i class="fas fa-shield-halved"></i> House Alignment</span>
+                <strong class="recap26-hl-value">Neutral Loyalist</strong>
               </div>
-              <div class="cs-countdown-label">Coming Soon &middot; December 2026</div>
+              <div class="recap26-hl-pill">
+                <span class="recap26-hl-label"><i class="fas fa-compass"></i> Known World</span>
+                <strong class="recap26-hl-value">5 Realms · 3 Continents</strong>
+              </div>
+              <div class="recap26-hl-pill is-pending">
+                <span class="recap26-hl-label"><i class="fas fa-snowflake"></i> Spotify Wrapped</span>
+                <strong class="recap26-hl-value">Coming Soon</strong>
+              </div>
+            </div>
+
+            <div class="recap26-grid">
+              <!-- YouTube Music 2026 Recap Card -->
+              <article class="recap26-card recap26-youtube" aria-label="YouTube Music 2026 Recap">
+                <header class="recap26-card-head">
+                  <div class="recap26-brand">
+                    <span class="recap26-brand-icon yt" aria-hidden="true">
+                      <i class="fas fa-dragon"></i>
+                    </span>
+                    <div>
+                      <span class="recap26-year-pill"><i class="fab fa-youtube"></i> 2026 Chronicle</span>
+                      <h3>YouTube Music</h3>
+                    </div>
+                  </div>
+                  <span class="recap26-source-tag"><i class="fas fa-scroll"></i> music.youtube.com/recap</span>
+                </header>
+
+                <div class="recap26-yt-body">
+                  <!-- Top Songs -->
+                  <div class="recap26-panel" role="region" aria-label="2026 Top Songs">
+                    <div class="recap26-pill-title"><span><i class="fas fa-scroll"></i> Top Songs</span></div>
+                    <ol class="recap26-rank-list">
+                      <li>
+                        <span class="recap26-num is-crown"><i class="fas fa-crown"></i></span>
+                        <span class="recap26-rank-text">Lose Yourself</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">2</span>
+                        <a href="https://youtu.be/OV5_LQArLa0?si=QVEEWGEoDkP8Gy0q" target="_blank" rel="noopener" class="recap26-rank-link">
+                          <i class="fas fa-music recap26-inline-icon"></i> You'll Never Walk Alone <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                      </li>
+                      <li>
+                        <span class="recap26-num">3</span>
+                        <span class="recap26-rank-text"><i class="fas fa-music recap26-inline-icon"></i> Mask Off</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">4</span>
+                        <span class="recap26-rank-text"><i class="fas fa-music recap26-inline-icon"></i> Bodies</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">5</span>
+                        <span class="recap26-rank-text"><i class="fas fa-music recap26-inline-icon"></i> Enemy <small>(From the series Arcane)</small></span>
+                      </li>
+                    </ol>
+                  </div>
+
+                  <!-- Top Artists -->
+                  <div class="recap26-panel" role="region" aria-label="2026 Top Artists">
+                    <div class="recap26-pill-title"><span><i class="fas fa-chess-king"></i> Top Artists</span></div>
+                    <ol class="recap26-rank-list">
+                      <li>
+                        <span class="recap26-num is-crown"><i class="fas fa-crown"></i></span>
+                        <span class="recap26-rank-text">Eminem</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">2</span>
+                        <a href="https://youtube.com/@michaeljackson?si=E_2F7tEguBq-Gfap" target="_blank" rel="noopener" class="recap26-rank-link">
+                          <i class="fas fa-microphone-lines recap26-inline-icon"></i> Michael Jackson <i class="fas fa-arrow-up-right-from-square"></i>
+                        </a>
+                      </li>
+                      <li>
+                        <span class="recap26-num">3</span>
+                        <span class="recap26-rank-text"><i class="fas fa-microphone-lines recap26-inline-icon"></i> Imagine Dragons</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">4</span>
+                        <span class="recap26-rank-text"><i class="fas fa-microphone-lines recap26-inline-icon"></i> Whitney Houston</span>
+                      </li>
+                      <li>
+                        <span class="recap26-num">5</span>
+                        <span class="recap26-rank-text"><i class="fas fa-microphone-lines recap26-inline-icon"></i> Future</span>
+                      </li>
+                    </ol>
+                  </div>
+
+                  <!-- My Top Genres (House Banners) -->
+                  <div class="recap26-panel recap26-genres-panel" role="region" aria-label="2026 Top Genres">
+                    <div class="recap26-pill-title"><span><i class="fas fa-fire-flame-curved"></i> My Top Genres</span></div>
+                    <div class="recap26-cassette-stack">
+                      <div class="recap26-cassette genre-pop" style="--pct: 31%;">
+                        <span class="recap26-num is-crown"><i class="fas fa-crown"></i></span>
+                        <div class="recap26-cassette-bar">
+                          <span class="recap26-genre-name"><i class="fas fa-star"></i> Pop</span>
+                          <span class="recap26-genre-pct is-top">31%</span>
+                        </div>
+                      </div>
+                      <div class="recap26-cassette genre-hiphop" style="--pct: 22%;">
+                        <span class="recap26-num">2</span>
+                        <div class="recap26-cassette-bar">
+                          <span class="recap26-genre-name"><i class="fas fa-fire-flame-curved"></i> Hip hop</span>
+                          <span class="recap26-genre-pct">22%</span>
+                        </div>
+                      </div>
+                      <div class="recap26-cassette genre-rnb" style="--pct: 14%;">
+                        <span class="recap26-num">3</span>
+                        <div class="recap26-cassette-bar">
+                          <span class="recap26-genre-name"><i class="fas fa-compact-disc"></i> R&amp;B</span>
+                          <span class="recap26-genre-pct">14%</span>
+                        </div>
+                      </div>
+                      <div class="recap26-cassette genre-indie" style="--pct: 4%;">
+                        <span class="recap26-num">4</span>
+                        <div class="recap26-cassette-bar">
+                          <span class="recap26-genre-name"><i class="fas fa-guitar"></i> Indie</span>
+                          <span class="recap26-genre-pct">4%</span>
+                        </div>
+                      </div>
+                      <div class="recap26-cassette genre-electronic" style="--pct: 4%;">
+                        <span class="recap26-num">5</span>
+                        <div class="recap26-cassette-bar">
+                          <span class="recap26-genre-name"><i class="fas fa-bolt"></i> Electronic</span>
+                          <span class="recap26-genre-pct">4%</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Alignment & Listening Time -->
+                  <div class="recap26-meta-col">
+                    <div class="recap26-panel recap26-alignment" role="region" aria-label="2026 Listener Alignment">
+                      <div class="recap26-pill-title"><span><i class="fas fa-shield-halved"></i> Listener Alignment</span></div>
+                      <div class="recap26-alignment-body">
+                        <span class="recap26-alignment-badge"><i class="fas fa-scale-balanced"></i> NEUTRAL LOYALIST</span>
+                        <p>Medium energy, listening on repeat</p>
+                      </div>
+                    </div>
+
+                    <div class="recap26-panel recap26-time" role="region" aria-label="2026 Listening Time">
+                      <div class="recap26-starburst">
+                        <i class="fas fa-hourglass-half recap26-seal-icon"></i>
+                        <strong>9,856</strong>
+                        <span>minutes</span>
+                      </div>
+                      <div class="recap26-pill-title"><span><i class="fas fa-headphones"></i> Listening Time</span></div>
+                    </div>
+                  </div>
+
+                  <!-- Countries Listened From -->
+                  <div class="recap26-panel recap26-countries" role="region" aria-label="2026 Countries Listened From">
+                    <div class="recap26-countries-head">
+                      <div class="recap26-pill-title"><span><i class="fas fa-earth-americas"></i> Realms of Sound</span></div>
+                      <p>Your listening spanned five distinct countries across three continents this year.</p>
+                    </div>
+                    <ol class="recap26-country-grid">
+                      <li>
+                        <span class="recap26-num is-crown"><i class="fas fa-flag-usa"></i></span>
+                        <div>
+                          <strong>United States</strong>
+                          <span>3 hours, 9 minutes</span>
+                        </div>
+                      </li>
+                      <li>
+                        <span class="recap26-num"><i class="fas fa-chess-rook"></i></span>
+                        <div>
+                          <strong>United Kingdom</strong>
+                          <span>46 minutes</span>
+                        </div>
+                      </li>
+                      <li>
+                        <span class="recap26-num"><i class="fas fa-globe-africa"></i></span>
+                        <div>
+                          <strong>Democratic Republic of the Congo</strong>
+                          <span>35 minutes</span>
+                        </div>
+                      </li>
+                      <li>
+                        <span class="recap26-num"><i class="fas fa-mountain-sun"></i></span>
+                        <div>
+                          <strong>Zimbabwe</strong>
+                          <span>6 minutes</span>
+                        </div>
+                      </li>
+                      <li>
+                        <span class="recap26-num"><i class="fas fa-snowflake"></i></span>
+                        <div>
+                          <strong>Sweden</strong>
+                          <span>4 minutes</span>
+                        </div>
+                      </li>
+                    </ol>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Spotify Wrapped 2026 Coming Soon Card (Night's Watch / Winter is Coming) -->
+              <aside class="recap26-card recap26-spotify" aria-label="Spotify Wrapped 2026 Coming Soon">
+                <header class="recap26-card-head">
+                  <div class="recap26-brand">
+                    <span class="recap26-brand-icon sp" aria-hidden="true">
+                      <i class="fas fa-snowflake"></i>
+                    </span>
+                    <div>
+                      <span class="recap26-year-pill"><i class="fab fa-spotify"></i> 2026 Edition</span>
+                      <h3>Spotify Wrapped</h3>
+                    </div>
+                  </div>
+                  <span class="recap26-status-pill"><i class="fas fa-hourglass-half"></i> Coming Soon</span>
+                </header>
+
+                <div class="recap26-sp-body">
+                  <div class="recap26-sp-hero">
+                    <div class="recap26-sp-burst">
+                      <i class="fas fa-crow"></i>
+                      <span>Wrapped is Coming</span>
+                    </div>
+                    <h4>Awaiting the Spotify Ravens</h4>
+                    <p>YouTube Recap is etched in gold, while Spotify Wrapped 2026 remains sealed until it drops this December.</p>
+                  </div>
+
+                  <div class="recap26-sp-slots" aria-hidden="true">
+                    <div class="recap26-sp-slot">
+                      <span><i class="fas fa-fire-flame-curved"></i> Top Genres</span>
+                      <strong>Pending...</strong>
+                    </div>
+                    <div class="recap26-sp-slot">
+                      <span><i class="fas fa-hourglass-half"></i> Listening Age</span>
+                      <strong>Pending...</strong>
+                    </div>
+                    <div class="recap26-sp-slot">
+                      <span><i class="fas fa-scroll"></i> Top Tracks</span>
+                      <strong>Pending...</strong>
+                    </div>
+                    <div class="recap26-sp-slot">
+                      <span><i class="fas fa-chess-king"></i> Top Artists</span>
+                      <strong>Pending...</strong>
+                    </div>
+                  </div>
+
+                  <div class="recap26-sp-footer">
+                    <span><i class="fab fa-spotify"></i> Guarding the keep until Wrapped arrives</span>
+                  </div>
+                </div>
+              </aside>
             </div>
           </div>
 
@@ -1417,7 +1663,7 @@
           </div><!-- end year-data 2025 -->
         </div>
         <!-- ======= Spotify Playlist ======= -->
-        <div class="spotify-playlist mb-5">
+        <!-- <div class="spotify-playlist mb-5">
           <div class="section-title">
             <h1>
               Now Listening
@@ -1453,7 +1699,7 @@
               width="100%" height="352" frameborder="0" allowfullscreen
               allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
           </div>
-        </div>
+        </div> -->
       </div>
 
     </div>

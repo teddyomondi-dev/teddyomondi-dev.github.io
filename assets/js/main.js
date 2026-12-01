@@ -789,6 +789,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function initYearSelector() {
     var selector = document.getElementById('year-select');
+    var heading = document.getElementById('year-review-heading');
     if (!selector) return;
 
     function switchYear(year) {
@@ -797,6 +798,9 @@ document.addEventListener('DOMContentLoaded', () => {
         el.style.display = isActive ? '' : 'none';
         el.setAttribute('aria-hidden', isActive ? 'false' : 'true');
       });
+      if (heading) {
+        heading.textContent = 'Year ' + year + ' in Review';
+      }
     }
 
     // Show 2026 by default on load
